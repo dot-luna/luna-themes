@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080">
+<title>Quiet fjord</title>
+<desc>Original wallpaper for Luna, 2026. MIT license. Palette attribution is in the theme LICENSE and CREDS.md.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#272d38"/><stop offset=".8" stop-color="#434c5e"/><stop offset="1" stop-color="#81a1c1"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#434c5e"/><stop offset="1" stop-color="#2e3440"/></linearGradient>
+ <linearGradient id="aurora" x2="1" y2=".7"><stop stop-color="#8fbcbb" stop-opacity="0"/><stop offset=".5" stop-color="#8fbcbb" stop-opacity=".12"/><stop offset="1" stop-color="#88c0d0" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1920V1080H0Z"/>
+<path d="M-100 300Q480 30 1100 300T2050 130L2050 300Q1500 530 1050 390T-100 420Z" fill="url(#aurora)"/>
+<circle cx="1380" cy="270" r="52" fill="#e5e9f0"/>
+<path d="M0 750L300 490 500 665 800 395 1040 660 1300 480 1590 690 1790 510 1920 630V1080H0Z" fill="#616e88"/>
+<path d="M655 535L800 395 935 544 834 498 793 511 755 472Z" fill="#d8dee9"/>
+<path d="M1180 587L1300 480 1410 560 1325 539 1290 551 1260 527Z" fill="#b7c4d8"/>
+<path d="M0 790L235 640 430 790 665 690 850 815 1100 750 1320 810 1530 715 1740 810 1920 735V1080H0Z" fill="#3b4252"/>
+<path d="M0 830Q480 810 960 840T1920 825V1080H0Z" fill="url(#water)"/>
+<g fill="none" stroke="#88c0d0" stroke-opacity=".12"><path d="M100 885H330M730 907H1200M1510 890H1830M1050 965H1460M325 990H760M1250 1040H1690"/></g>
+<path d="M0 800L120 730 270 850 350 875 500 1080H0Z" fill="#272d38"/>
+<path d="M1520 1080L1670 970 1780 935 1850 790 1920 730V1080Z" fill="#222731"/>
+</svg>

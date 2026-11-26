@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080">
+<title>Mauve dunes</title>
+<desc>Original wallpaper for Luna, 2026. MIT license. Palette attribution is in the theme LICENSE and CREDS.md.</desc>
+<defs>
+ <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#11111b"/><stop offset="1" stop-color="#313244"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f2cdcd"/><stop offset="1" stop-color="#cba6f7"/></linearGradient>
+ <linearGradient id="dune" x2=".8" y2="1"><stop stop-color="#7f6b94"/><stop offset="1" stop-color="#45475a"/></linearGradient>
+ <linearGradient id="front" x2=".5" y2="1"><stop stop-color="#45475a"/><stop offset="1" stop-color="#181825"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1920V1080H0Z"/>
+<circle cx="1360" cy="390" r="153" fill="#cba6f7" opacity=".035"/>
+<circle cx="1360" cy="390" r="112" fill="url(#sun)"/>
+<path d="M0 725C300 610 560 660 850 700S1490 500 1920 630V1080H0Z" fill="#585b70"/>
+<path d="M0 640C380 480 650 620 940 800S1510 920 1920 710V1080H0Z" fill="url(#dune)"/>
+<path d="M0 848C390 960 570 755 1010 738S1640 1020 1920 915V1080H0Z" fill="url(#front)"/>
+<path d="M0 848C390 960 570 755 1010 738" fill="none" stroke="#cba6f7" stroke-opacity=".16" stroke-width="2"/>
+<path d="M0 1030C320 950 720 1030 920 1080H0Z" fill="#181825"/>
+<g fill="#cdd6f4" opacity=".45"><circle cx="400" cy="240" r="1.2"/><circle cx="860" cy="140" r="1.6"/><circle cx="1740" cy="210" r="1.2"/><circle cx="1040" cy="320" r="1"/></g>
+</svg>

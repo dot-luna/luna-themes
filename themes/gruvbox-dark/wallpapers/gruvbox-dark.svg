@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080">
+<title>Amber valley</title>
+<desc>Original wallpaper for Luna, 2026. MIT license. Palette attribution is in the theme LICENSE and CREDS.md.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1d2021"/><stop offset=".7" stop-color="#504945"/><stop offset="1" stop-color="#a89984"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fabd2f"/><stop offset="1" stop-color="#d79921"/></linearGradient>
+ <linearGradient id="hill" x2=".3" y2="1"><stop stop-color="#665c54"/><stop offset="1" stop-color="#3c3836"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1920V1080H0Z"/>
+<circle cx="1420" cy="435" r="155" fill="#fabd2f" opacity=".035"/>
+<circle cx="1420" cy="435" r="108" fill="url(#sun)"/>
+<path d="M0 710Q330 640 650 715T1240 670T1920 720V1080H0Z" fill="#7c6f64"/>
+<path d="M0 790Q230 510 590 690T1220 800T1920 630V1080H0Z" fill="url(#hill)"/>
+<path d="M0 800Q450 660 960 930T1920 860V1080H0Z" fill="#454735"/>
+<path d="M0 960Q380 1020 760 890T1380 980T1920 940V1080H0Z" fill="#282828"/>
+<path d="M1920 1080H1180Q1260 955 1450 900T1630 770" fill="none" stroke="#d79921" stroke-width="3" stroke-opacity=".18"/>
+<g fill="#1d2021"><path d="M270 900V785L240 817 254 780 240 780 270 733 300 780H286L301 817 275 791V900Z"/><path d="M320 925V838L300 859 310 832H301L322 797 343 832H334L345 859 325 840V925Z"/></g>
+</svg>
