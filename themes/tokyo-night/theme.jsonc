@@ -1,4 +1,4 @@
-// tokyo-night for Luna. See CREDS.md and LICENSE for palette attribution.
+// tokyo-night for Luna. See ../../CREDS.md and LICENSE for palette attribution.
 {
   "colors": {
     "accent": "#7aa2f7",
@@ -51,7 +51,7 @@
     "mono": "Iosevka Nerd Font",
   },
   "wallpaper": {
-    "sources": ["wallpapers/tokyo-night.png"],
+    "sources": ["wallpapers/neon-city.png", "wallpapers/synthwave-bike.png"],
   },
   "appearance": {
     "gaps": {

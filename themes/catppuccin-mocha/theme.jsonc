@@ -1,4 +1,4 @@
-// catppuccin-mocha for Luna. See CREDS.md and LICENSE for palette attribution.
+// catppuccin-mocha for Luna. See ../../CREDS.md and LICENSE for palette attribution.
 {
   "colors": {
     "accent": "#cba6f7",
@@ -51,7 +51,11 @@
     "mono": "JetBrainsMono Nerd Font",
   },
   "wallpaper": {
-    "sources": ["wallpapers/catppuccin-mocha.png"],
+    "sources": [
+      "wallpapers/cabin.jpg",
+      "wallpapers/city-horizon.jpg",
+      "wallpapers/mountain-range.jpg",
+    ],
   },
   "appearance": {
     "gaps": {

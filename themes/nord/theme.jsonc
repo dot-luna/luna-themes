@@ -1,4 +1,4 @@
-// nord for Luna. See CREDS.md and LICENSE for palette attribution.
+// nord for Luna. See ../../CREDS.md and LICENSE for palette attribution.
 {
   "colors": {
     "accent": "#88c0d0",
@@ -51,7 +51,7 @@
     "mono": "FiraCode Nerd Font",
   },
   "wallpaper": {
-    "sources": ["wallpapers/nord.png"],
+    "sources": ["wallpapers/nord-hills.png", "wallpapers/minimal-nord.png"],
   },
   "appearance": {
     "gaps": {

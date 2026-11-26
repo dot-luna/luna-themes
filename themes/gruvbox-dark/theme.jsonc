@@ -1,4 +1,4 @@
-// gruvbox-dark for Luna. See CREDS.md and LICENSE for palette attribution.
+// gruvbox-dark for Luna. See ../../CREDS.md and LICENSE for palette attribution.
 {
   "colors": {
     "accent": "#fabd2f",
@@ -51,7 +51,7 @@
     "mono": "Iosevka Nerd Font",
   },
   "wallpaper": {
-    "sources": ["wallpapers/gruvbox-dark.png"],
+    "sources": ["wallpapers/sunset.png"],
   },
   "appearance": {
     "gaps": {

@@ -1,20 +1,24 @@
 # Credits
 
-Original wallpapers and palette adaptations were created for this collection with Codex.
-Upstream palettes retain their own licenses.
-
-- **[Tokyo Night](https://github.com/folke/tokyonight.nvim)** by folke and Tokyo Night contributors, Apache-2.0. [Credits and wallpaper](themes/tokyo-night/CREDS.md), [license](themes/tokyo-night/LICENSE).
-- **[Catppuccin Mocha](https://github.com/catppuccin/palette)** by Catppuccin, MIT. [Credits and wallpaper](themes/catppuccin-mocha/CREDS.md), [license](themes/catppuccin-mocha/LICENSE).
-- **[Catppuccin Latte](https://github.com/catppuccin/palette)** by Catppuccin, MIT. [Credits and wallpaper](themes/catppuccin-latte/CREDS.md), [license](themes/catppuccin-latte/LICENSE).
-- **[Gruvbox Dark](https://github.com/morhetz/gruvbox)** by morhetz, MIT/X11. [Credits and wallpaper](themes/gruvbox-dark/CREDS.md), [license](themes/gruvbox-dark/LICENSE).
-- **[Nord](https://github.com/nordtheme/nord)** by Sven Greb, MIT. [Credits and wallpaper](themes/nord/CREDS.md), [license](themes/nord/LICENSE).
-
-Font credits (font binaries are not bundled):
-
-- [Outfit](https://github.com/Outfitio/Outfit-Fonts), SIL OFL 1.1.
-- [Iosevka](https://github.com/be5invis/Iosevka), SIL OFL 1.1.
-- [Inter](https://github.com/rsms/inter), SIL OFL 1.1.
-- [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic), SIL OFL 1.1.
-- [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), SIL OFL 1.1.
-- [Fira Code](https://github.com/tonsky/FiraCode), SIL OFL 1.1.
-- [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) provides the patched mono packages; upstream font and icon licenses apply.
+- [Tokyo Night](https://github.com/folke/tokyonight.nvim)
+- [Tokyo Night original](https://github.com/enkia/tokyo-night-vscode-theme)
+- [Catppuccin](https://github.com/catppuccin/palette)
+- [Gruvbox](https://github.com/morhetz/gruvbox)
+- [Nord](https://github.com/nordtheme/nord)
+- [Outfit](https://github.com/Outfitio/Outfit-Fonts)
+- [Iosevka](https://github.com/be5invis/Iosevka)
+- [Inter](https://github.com/rsms/inter)
+- [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic)
+- [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
+- [Fira Code](https://github.com/tonsky/FiraCode)
+- [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
+- [neon-city.png](https://github.com/atraxsrc/cool-wallpapers/blob/main/tokyonight/neon-city-5120x2880.png)
+- [synthwave-bike.png](https://github.com/atraxsrc/cool-wallpapers/blob/main/tokyonight/synthwave-bike-3840x2160.png)
+- [cabin.jpg](https://github.com/orangci/walls-catppuccin-mocha/blob/master/cabin-2.jpg)
+- [city-horizon.jpg](https://github.com/orangci/walls-catppuccin-mocha/blob/master/city-horizon.jpg)
+- [mountain-range.jpg](https://github.com/orangci/walls-catppuccin-mocha/blob/master/mountain-range.jpg)
+- [sunset.png](https://github.com/AngelJumbo/gruvbox-wallpapers/blob/main/wallpapers/minimalistic/sunset.png)
+- [nord-hills.png](https://github.com/linuxdotexe/nordic-wallpapers/blob/master/wallpapers/ign_nordhills.png)
+- [minimal-nord.png](https://github.com/linuxdotexe/nordic-wallpapers/blob/master/wallpapers/Minimal-Nord.png)
+- [comfy.png](https://github.com/rishav12s/Cat-Latte/blob/Cat-Latte/Configs/.config/hyde/themes/Cat%20Latte/wallpapers/comfy.png)
+- [dreamy.jpg](https://github.com/rishav12s/Cat-Latte/blob/Cat-Latte/Configs/.config/hyde/themes/Cat%20Latte/wallpapers/dreamy.jpg)

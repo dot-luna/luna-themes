@@ -1,4 +1,4 @@
-// catppuccin-latte for Luna. See CREDS.md and LICENSE for palette attribution.
+// catppuccin-latte for Luna. See ../../CREDS.md and LICENSE for palette attribution.
 {
   "colors": {
     "accent": "#1a59d5",
@@ -51,7 +51,7 @@
     "mono": "JetBrainsMono Nerd Font",
   },
   "wallpaper": {
-    "sources": ["wallpapers/catppuccin-latte.png"],
+    "sources": ["wallpapers/comfy.png", "wallpapers/dreamy.jpg"],
   },
   "appearance": {
     "gaps": {
