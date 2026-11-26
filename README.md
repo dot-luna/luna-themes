@@ -1,13 +1,11 @@
 # Luna themes
 
-Five complete themes for Luna, with fonts, appearance settings and bundled 4K wallpapers.
-Requires the Luna CLI. From this repository:
+A collection of themes with matching wallpapers.
 
-```sh
-luna theme install themes/catppuccin-mocha
-luna theme set catppuccin-mocha
-luna wallpaper set catppuccin-mocha.png
-```
+- [Tokyo Night](themes/tokyo-night)
+- [Catppuccin Mocha](themes/catppuccin-mocha)
+- [Gruvbox Dark](themes/gruvbox-dark)
+- [Nord](themes/nord)
+- [Catppuccin Latte](themes/catppuccin-latte) (light)
 
-Includes Tokyo Night, Catppuccin Mocha, Gruvbox Dark, Nord and Catppuccin Latte (light).
-See [DOCS.md](DOCS.md) for fonts and usage, and [CREDS.md](CREDS.md) for attribution.
+See [CREDS.md](CREDS.md) for credits and licenses.
