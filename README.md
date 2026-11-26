@@ -10,4 +10,4 @@ luna wallpaper set catppuccin-mocha.png
 ```
 
 Includes Tokyo Night, Catppuccin Mocha, Gruvbox Dark, Nord and Catppuccin Latte (light).
-See [DOCS.md](DOCS.md) for fonts and checks, and [CREDS.md](CREDS.md) for attribution.
+See [DOCS.md](DOCS.md) for fonts and usage, and [CREDS.md](CREDS.md) for attribution.

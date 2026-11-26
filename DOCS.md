@@ -25,24 +25,4 @@ Disabled text and decorative dividers are excluded from the text threshold.
 The text threshold follows [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
 These are Luna adaptations; per-theme [credits](CREDS.md) list palette adjustments.
 
-## Checks
-
-Use a Luna checkout with the Settings mock and its dependencies available.
-The checks import Luna's owning theme schema and resolver rather than a separate schema.
-
-```sh
-LUNA_ROOT=/path/to/luna-next bun run check
-LUNA_ROOT=/path/to/luna-next bun test
-LUNA_ROOT=/path/to/luna-next bun run review
-```
-
-Tests use temporary homes and fake package/GSettings commands. They check actual
-Luna installation and selection without changing the desktop. `review` needs
-Qt 6's `qmltestrunner`, Fontconfig and the declared fonts. It renders the existing
-Luna Settings components at three window sizes and saves captures under `review/`.
-Missing fonts fail instead of silently using substitutes. To avoid installing fonts,
-set `LUNA_THEME_FONT_DIR` to a directory containing extracted font files.
-The renderer uses those files only in its own process.
-
 The SVGs can be exported again with `rsvg-convert --output wallpaper.png wallpaper.svg`.
-Luna's current installer and Settings application are unchanged by this repository.

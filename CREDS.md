@@ -11,7 +11,7 @@ Luna-authored work is MIT licensed. Upstream palettes retain their own licenses.
 - **[Nord](https://github.com/nordtheme/nord)** by Sven Greb, MIT. [Mapping notes and wallpaper](themes/nord/CREDS.md), [license](themes/nord/LICENSE).
 
 Every theme explicitly defines its full palette, font families, font packages and appearance.
-Small text and semantic fill pairs are checked for at least 4.5:1 contrast on opaque surfaces.
+Small text and semantic fill pairs were checked for at least 4.5:1 contrast on opaque surfaces.
 Contrast adjustments are listed per theme; these are Luna adaptations, not official upstream ports.
 
 Font binaries are not redistributed. The theme installer uses declared packages:
