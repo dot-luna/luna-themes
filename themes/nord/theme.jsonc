@@ -61,12 +61,12 @@
     "border_width": 1,
     "rounding": 8,
     "opacity": {
-      "active": 1,
-      "inactive": 1,
+      "active": 0.9,
+      "inactive": 0.85,
       "fullscreen": 1,
     },
     "blur": {
-      "enabled": false,
+      "enabled": true,
       "passes": 3,
       "size": 10,
     },
